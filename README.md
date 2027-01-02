@@ -1,4 +1,4 @@
-### 🚀最后更新时间: 2027-01-02 15:02:56
+### 🚀最后更新时间: 2027-01-02 16:31:27
 
 # Allblue 免费 Clash 订阅（Clash Verge Rev / FlClash / Clash Meta）
 
@@ -17,7 +17,7 @@
 ### 🚀免费Clash订阅链接（Clash Verge Rev / FlClash / Clash Meta for Android 通用）
 
 ```
-https://adywo8.absslk.xyz/3e74868513383fe645c54dbb156273c6
+https://XK2amz.absslk.xyz/924a1addd0798734c0967dacb460421d
 ```
 
 ## 选哪个 Clash 客户端
